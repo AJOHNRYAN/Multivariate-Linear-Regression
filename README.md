@@ -5,20 +5,20 @@ To write a python program to implement multivariate linear regression and predic
 1.	Hardware – PCs
 2.	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-### Step1
-<br>
+## Step1
+import numpy,matplotlib,datasets,linear_model,metrices
 
-### Step2
-<br>
+## Step2
+Define a feature matrix and response vector
 
-### Step3
-<br>
+## Step3
+Create a linear regression object
 
-### Step4
-<br>
+## Step4
+Train the model using training sets
 
-### Step5
-<br>
+## Step5
+Plot for residual error
 
 ## Program:
 ```
@@ -86,11 +86,6 @@ plt.ylabel("Residual Errors")
 
 plt.savefig("residual_errors.png")
 plt.show()
-
-
-
-
-
 
 ```
 ## Output:
